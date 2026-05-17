@@ -1,0 +1,33 @@
+end command list to upload a local project to GitHub.
+
+Run these inside your project folder in CMD/PowerShell.
+
+✅ 0) Create an empty repo on GitHub (no files ideally)
+
+Create repo, copy its URL like:
+https://github.com/USERNAME/REPO.git
+
+✅ 1) Start git in your folder
+git init
+✅ 2) Make branch name same as GitHub
+git branch -M main
+✅ 3) Connect to GitHub repo
+git remote remove origin   # if it already exists (ignore error if not)
+git remote add origin https://github.com/USERNAME/REPO.git
+✅ 4) Add your project files
+git add .
+✅ 5) Commit (snapshot)
+git commit -m "First commit"
+✅ 6) If GitHub repo already has README or files (important)
+git pull origin main --allow-unrelated-histories
+
+Save & exit if editor opens.
+
+(If GitHub repo was truly empty, you can skip this step.)
+
+✅ 7) Push to GitHub
+git push -u origin main
+✅ After this (daily changes)
+git add .
+git commit -m "changes"
+git push
