@@ -1,0 +1,101 @@
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git push -u origin main
+To https://github.com/RadhikaRKatkade/spWebsite.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/RadhikaRKatkade/spWebsite.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+>> git commit -m "changes"
+>> git push
+[main b720d13] changes
+fatal: The current branch main has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin main
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git push --set-upstream origin main
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (7/7), 581 bytes | 145.00 KiB/s, done.
+Total 7 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), done.
+branch 'main' set up to track 'origin/main'.
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git status
+On branch main
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        git commands
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git add .
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git commit -m "changes"
+[main c09bec0] changes
+ 1 file changed, 33 insertions(+)
+ create mode 100644 git commands
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git push
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 761 bytes | 761.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/RadhikaRKatkade/spWebsite.git
+
+
+
+
+
+
+
+
+                                                              git branch TeamB
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git branch
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git switch TeamB
+Switched to branch 'TeamB'
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git status
+On branch TeamB
+  (use "git add <file>..." to include in what will be committed)
+        login
+        register page
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git add .
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git commit -m "TeamB : added login and register page "
+[TeamB 830aa66] TeamB : added login and register page
+ 2 files changed, 2 insertions(+)
+ create mode 100644 login
+ create mode 100644 register page
+PS C:\Users\DELL\OneDrive\Documents\Git and Github\spWebsite> git log 
+commit 830aa669c6ed89ce8b09dcfd22409f881a094345 (HEAD -> TeamB)
+Author: RadhikaRKatkade <radhikakatkade4@gmail.com>
+Date:   Sun May 17 18:13:55 2026 +0530
+
+    TeamB : added login and register page
+
+commit c09bec05fb13bb9801bb2e8556467b5914abf4f2 (origin/main, main)
+Author: RadhikaRKatkade <radhikakatkade4@gmail.com>
+Date:   Sun May 17 18:00:13 2026 +0530
+
+    changes
+
+:
+commit 830aa669c6ed89ce8b09dcfd22409f881a094345 (HEAD -> TeamB)
+Author: RadhikaRKatkade <radhikakatkade4@gmail.com>
+Date:   Sun May 17 18:13:55 2026 +0530
+
+    TeamB : added login and register page
+
+commit c09bec05fb13bb9801bb2e8556467b5914abf4f2 (origin/main, main)
+Author: RadhikaRKatkade <radhikakatkade4@gmail.com>
+Date:   Sun May 17 18:00:13 2026 +0530
+
+    changes
+
+:
